@@ -1,0 +1,43 @@
+{
+  "project_type": "crm",
+  "modules": [
+    "contacts",
+    "calendar",
+    "tasks",
+    "reports"
+  ],
+  "pages": [
+    "dashboard",
+    "contacts_list",
+    "contact_details",
+    "calendar_view",
+    "task_list",
+    "report_generator",
+    "login",
+    "register",
+    "profile"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "dashboard",
+      "contacts_list",
+      "contact_details",
+      "calendar_view",
+      "task_list",
+      "profile"
+    ],
+    "admin": [
+      "dashboard",
+      "contacts_list",
+      "contact_details",
+      "calendar_view",
+      "task_list",
+      "report_generator",
+      "user_management"
+    ]
+  }
+}
